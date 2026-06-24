@@ -1,0 +1,9 @@
+# Never commit these
+.env
+venv/
+__pycache__/
+*.pyc
+applications.csv
+*.egg-info/
+dist/
+.DS_Store
